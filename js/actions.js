@@ -32,7 +32,7 @@ const ACT={
  adddebt:()=>{ST.debts.push({id:uid(),n:'Utang baru',bal:0,rate:2});dirty('state');render()},
  deldebt:id=>{ST.debts=ST.debts.filter(d=>d.id!==id);dirty('state');render()},
  paydebt:async()=>{const c=calc(curM());if(!await ask(`Kurangi sisa utang sebesar ${rp(c.kons)} (bayar bulan ini, termasuk bunga)?`,'Ya, catat'))return;let p=c.kons;for(const d of [...ST.debts].sort((a,b)=>b.rate-a.rate)){const i=d.bal*d.rate/100,need=d.bal+i,use=Math.min(p,need);d.bal=Math.max(0,Math.round(need-use));p-=use;if(p<=0)break}dirty('state');toast('Pembayaran utang dicatat');render()},
- addgoal:()=>{ST.goals.push({id:uid(),n:'Liburan keluarga',target:5000000,saved:0,date:''});dirty('state');render()},
+ addgoal:()=>{ST.goals.push({id:uid(),n:'Target baru',target:0,saved:0,date:''});dirty('state');toast('Target baru ditambahkan, ketuk namanya untuk mengganti');render()},
  delgoal:id=>{ST.goals=ST.goals.filter(g=>g.id!==id);dirty('state');render()},
  addwish:()=>{ST.wish.push({id:uid(),n:'Barang baru',link:'',price:0,done:false});dirty('state');render()},
  delwish:id=>{ST.wish=ST.wish.filter(w=>w.id!==id);dirty('state');render()},

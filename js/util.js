@@ -15,6 +15,7 @@ const TODAYK=mkey(now);
 const mlab=k=>{const[y,m]=k.split('-');return BLN[+m-1]+' '+y};
 const mshift=(k,n)=>{const[y,m]=k.split('-').map(Number);return mkey(new Date(y,m-1+n,1))};
 const dim=k=>{const[y,m]=k.split('-').map(Number);return new Date(y,m,0).getDate()};
+const tglID=s=>{const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(s||'');return m?(+m[3])+' '+BLN[+m[2]-1]+' '+m[1]:s};
 const roundTo=(x,s)=>Math.round(x/s)*s;
 const clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
 

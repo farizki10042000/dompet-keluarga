@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tutorial Firebase untuk Dompet Keluarga</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e1116);--ink:light-dark(#0f1115,#eef1f5);--mut:light-dark(#5b6270,#9ea7b6);--line:light-dark(#e3e6eb,#262c36);--soft:light-dark(#f4f5f7,#161b23);--acc:#00a05a;--warn:#c27c00}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:780px;margin:auto;padding:32px 20px 80px}
+h1{font-size:34px;line-height:1.15;margin:0 0 8px}
+h2{font-size:22px;margin:40px 0 10px;display:flex;gap:12px;align-items:center}
+h2 span{flex:none;width:36px;height:36px;border-radius:50%;background:var(--acc);color:#fff;display:grid;place-items:center;font-size:17px}
+.lead{color:var(--mut);font-size:17px}
+ol,ul{padding-left:22px}li{margin:6px 0}
+b,code{white-space:nowrap}
+code{background:var(--soft);border:1px solid var(--line);border-radius:6px;padding:1px 6px;font-size:14.5px}
+pre{background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:14px;overflow-x:auto;font-size:14px;line-height:1.5}
+.box{border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:14px 0;background:var(--soft)}
+.warn{border-left:5px solid var(--warn)}.tip{border-left:5px solid var(--acc)}
+table{width:100%;border-collapse:collapse;font-size:15px}td,th{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;vertical-align:top}th{color:var(--mut);font-size:13px}
+nav{display:flex;flex-wrap:wrap;gap:6px;margin:18px 0}nav a{border:1px solid var(--line);border-radius:99px;padding:5px 12px;color:var(--ink);text-decoration:none;font-size:14px}
+</style>
+</head>
+<body>
+<main>
+<h1>Tutorial Firebase untuk Dompet Keluarga</h1>
+<p class="lead">Firebase menyimpan data keluarga secara online dan mengatur login Google, supaya HP dan laptop melihat data yang sama. Gratis, tanpa kartu kredit. Waktu yang dibutuhkan sekitar 15 menit.</p>
+<nav><a href="#s1">1. Proyek</a><a href="#s2">2. Aplikasi web</a><a href="#s3">3. Login Google</a><a href="#s4">4. Database</a><a href="#s5">5. Aturan keamanan</a><a href="#s6">6. Izinkan alamat situs</a><a href="#s7">7. Uji coba</a><a href="#masalah">Masalah umum</a></nav>
+
+<div class="box tip"><b>Siapkan dulu:</b>
+<ul><li>Akun Gmail <b>pribadi</b>, bukan akun kantor.</li>
+<li>Folder <code>dompet-keluarga</code>, terutama file <code>config.js</code> dan <code>firestore.rules</code>.</li>
+<li>Email Google pasangan, kalau ia juga mau ikut membuka aplikasi.</li></ul>
+Tampilan Firebase kadang berubah sedikit. Kalau nama menu tidak persis sama, cari kata kuncinya (Authentication, Firestore, Rules).</div>
+
+<h2 id="s1"><span>1</span>Buat proyek Firebase</h2>
+<ol>
+<li>Buka <b>console.firebase.google.com</b> di laptop, lalu masuk dengan Gmail pribadi.</li>
+<li>Klik <b>Create a project</b> (atau <b>Buat project</b>).</li>
+<li>Isi nama proyek, misalnya <code>dompet-keluarga</code>. Centang persetujuan, lalu <b>Continue</b>.</li>
+<li>Kalau ditawari asisten AI (Gemini), boleh dimatikan. <b>Continue</b>.</li>
+<li>Di layar <b>Google Analytics</b>, matikan tombolnya (tidak diperlukan), lalu klik <b>Create project</b>.</li>
+<li>Tunggu sampai muncul "Your new project is ready", lalu klik <b>Continue</b>.</li>
+</ol>
+
+<h2 id="s2"><span>2</span>Daftarkan aplikasi web dan isi config.js</h2>
+<ol>
+<li>Di halaman utama proyek (Project Overview), klik ikon <b>&lt;/&gt;</b> (Web).</li>
+<li><b>App nickname</b>: isi <code>Dompet Keluarga Web</code>. Kotak <b>Firebase Hosting</b> jangan dicentang.</li>
+<li>Klik <b>Register app</b>. Akan muncul kode seperti ini:
+<pre>const firebaseConfig = {
+  apiKey: "AIzaSyB...xyz",
+  authDomain: "dompet-keluarga-1a2b3.firebaseapp.com",
+  projectId: "dompet-keluarga-1a2b3",
+  storageBucket: "dompet-keluarga-1a2b3.firebasestorage.app",
+  messagingSenderId: "123456789012",
+  appId: "1:123456789012:web:abc123def456"
+};</pre></li>
+<li>Buka file <code>config.js</code> di folder dompet-keluarga dengan <b>Notepad</b> (klik kanan → Open with → Notepad).</li>
+<li>Ganti setiap tulisan <code>ISI_...</code> dengan nilai dari Firebase. Tanda kutip tetap dipakai. Baris <code>collection: "dompet"</code> jangan diubah. Hasilnya kira-kira:
+<pre>window.FIREBASE_CONFIG = {
+  apiKey: "AIzaSyB...xyz",
+  authDomain: "dompet-keluarga-1a2b3.firebaseapp.com",
+  projectId: "dompet-keluarga-1a2b3",
+  storageBucket: "dompet-keluarga-1a2b3.firebasestorage.app",
+  messagingSenderId: "123456789012",
+  appId: "1:123456789012:web:abc123def456",
+  collection: "dompet"
+};</pre></li>
+<li>Simpan (Ctrl+S), lalu kembali ke Firebase dan klik <b>Continue to console</b>.</li>
+</ol>
+<div class="box tip">Kalau layar kode terlanjur tertutup: klik ikon roda gigi di kiri atas → <b>Project settings</b> → tab <b>General</b> → bagian <b>Your apps</b> → pilih <b>Config</b>.</div>
+<div class="box">Nilai <code>apiKey</code> memang boleh terlihat orang lain. Yang menjaga data adalah aturan keamanan di langkah 5.</div>
+
+<h2 id="s3"><span>3</span>Aktifkan login Google</h2>
+<ol>
+<li>Di menu kiri, buka <b>Build → Authentication</b> (di tampilan baru bisa bernama <b>Security → Authentication</b>).</li>
+<li>Klik <b>Get started</b>.</li>
+<li>Buka tab <b>Sign-in method</b>, lalu pilih <b>Google</b>.</li>
+<li>Nyalakan tombol <b>Enable</b>. Di <b>Support email for project</b>, pilih Gmail kamu.</li>
+<li>Klik <b>Save</b>. Status Google berubah menjadi <b>Enabled</b>.</li>
+</ol>
+
+<h2 id="s4"><span>4</span>Buat database Firestore</h2>
+<ol>
+<li>Di menu kiri, buka <b>Build → Firestore Database</b> (di tampilan baru bisa bernama <b>Databases &amp; Storage → Firestore</b>).</li>
+<li>Klik <b>Create database</b>. Kalau ditanya edisi, pilih <b>Standard</b>.</li>
+<li><b>Database ID</b>: biarkan <code>(default)</code>.</li>
+<li><b>Location</b>: pilih <code>asia-southeast2 (Jakarta)</code>, lalu <b>Next</b>.</li>
+<li>Pilih <b>Start in production mode</b>, lalu klik <b>Create</b>. Tunggu sampai halaman database kosong muncul.</li>
+</ol>
+<div class="box warn">Lokasi database tidak bisa diubah setelah dibuat. Pastikan memilih Jakarta.</div>
+
+<h2 id="s5"><span>5</span>Pasang aturan keamanan</h2>
+<ol>
+<li>Masih di halaman Firestore, buka tab <b>Rules</b>.</li>
+<li>Hapus semua isi kotak aturan.</li>
+<li>Buka file <code>firestore.rules</code> dengan Notepad, salin semua isinya, lalu tempel ke kotak aturan.</li>
+<li>Ganti <code>emailkamu@gmail.com</code> dan <code>emailpasangan@gmail.com</code> dengan email yang boleh membuka data. Tulis dengan <b>huruf kecil semua</b>. Kalau hanya satu email:
+<pre>&amp;&amp; request.auth.token.email in ['tom.pribadi@gmail.com'];</pre></li>
+<li>Klik <b>Publish</b>.</li>
+</ol>
+<div class="box tip">Artinya: hanya orang yang login dengan email di daftar itu yang bisa membaca atau mengubah data keluarga. Orang lain yang tahu alamat situsnya tetap tidak bisa melihat apa pun.</div>
+
+<h2 id="s6"><span>6</span>Izinkan alamat situs (setelah GitHub Pages aktif)</h2>
+<p>Langkah ini dikerjakan setelah aplikasi diunggah ke GitHub dan GitHub Pages menyala (lihat README langkah 4).</p>
+<ol>
+<li>Di Firebase, buka <b>Authentication</b> → tab <b>Settings</b> → <b>Authorized domains</b>.</li>
+<li>Klik <b>Add domain</b>.</li>
+<li>Isi alamat GitHub Pages <b>tanpa</b> <code>https://</code> dan <b>tanpa</b> nama folder. Contoh: kalau situsnya <code>https://tomfinance.github.io/dompet-keluarga/</code>, isi <code>tomfinance.github.io</code>.</li>
+<li>Klik <b>Add</b>.</li>
+</ol>
+
+<h2 id="s7"><span>7</span>Uji coba</h2>
+<ol>
+<li>Buka alamat situs GitHub Pages kamu di laptop.</li>
+<li>Klik <b>Masuk dengan Google</b>, lalu pilih Gmail yang ada di aturan.</li>
+<li>Klik ikon roda gigi → <b>Impor data</b> → pilih file <code>data-awal-keluarga.json</code> (di folder TOM FINANCE, di luar folder dompet-keluarga) → <b>Impor</b>.</li>
+<li>Cek di Firebase: <b>Firestore → tab Data</b> akan menampilkan koleksi <code>dompet</code> berisi dokumen <code>state</code>, <code>m-2026-12</code>, dan <code>market</code>.</li>
+<li>Buka alamat yang sama di HP, login dengan Gmail yang sama. Angkanya harus sama dengan di laptop.</li>
+</ol>
+
+<h2 id="masalah">Masalah umum</h2>
+<table>
+<tr><th>Yang muncul</th><th>Penyebab dan solusinya</th></tr>
+<tr><td>Tulisan di bawah judul: "Mode lokal: Firebase belum diatur"</td><td>config.js masih berisi <code>ISI_...</code>, atau file yang di GitHub belum versi terbaru. Unggah ulang config.js, lalu muat ulang paksa dengan Ctrl+F5.</td></tr>
+<tr><td>"Login gagal: ... auth/unauthorized-domain"</td><td>Alamat situs belum diizinkan. Kerjakan langkah 6.</td></tr>
+<tr><td>"Email ... belum diizinkan membuka data ini"</td><td>Email di aturan (langkah 5) belum sama persis, atau masih huruf besar. Perbaiki, Publish, lalu muat ulang.</td></tr>
+<tr><td>Jendela login tidak muncul</td><td>Browser memblokir pop-up. Izinkan pop-up untuk situs ini. Di HP, aplikasi otomatis pindah ke mode login penuh layar.</td></tr>
+<tr><td>Data di HP berbeda dengan di laptop</td><td>Login dengan akun Google yang berbeda. Keluar (Pengaturan → Keluar), lalu masuk dengan akun yang sama.</td></tr>
+<tr><td>Firebase menawarkan upgrade ke paket Blaze</td><td>Abaikan. Paket gratis (Spark) sudah jauh lebih dari cukup: 1 GB data dan 50.000 pembacaan per hari.</td></tr>
+</table>
+
+<div class="box warn" style="margin-top:24px"><b>Penting:</b> file <code>data-awal-keluarga.json</code> dan file cadangan hasil ekspor berisi angka keuanganmu. Simpan di laptop saja, jangan diunggah ke GitHub.</div>
+</main>
+</body>
+</html>

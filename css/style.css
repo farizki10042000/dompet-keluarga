@@ -115,3 +115,17 @@ a.chip{text-decoration:none;color:var(--ink)}a.chip.on{color:var(--bg)}
 .gate.on{display:flex}
 .gate-in{max-width:420px;text-align:center;display:grid;gap:14px;justify-items:center}
 .gate-in h1{font-size:34px}.gate-in p{color:var(--mut);margin:0}
+
+/* ===== Tema pilihan (disimpan per perangkat) ===== */
+:root[data-theme=laut]{color-scheme:light;--bg:#eef6ff;--soft:#dcebfd;--line:#c4d8f0;--ink:#0b2545;--mut:#4a6283;--st:#fff}
+:root[data-theme=hijau]{color-scheme:light;--bg:#f0f8f1;--soft:#dcefe0;--line:#c5e0cb;--ink:#12301c;--mut:#4c6b55;--st:#fff}
+:root[data-theme=pink]{color-scheme:light;--bg:#fff3f6;--soft:#ffe1ea;--line:#f4c6d4;--ink:#3d0f1f;--mut:#85566a;--st:#fff}
+:root[data-theme=krem]{color-scheme:light;--bg:#faf6ef;--soft:#f0e6d6;--line:#e1d3bc;--ink:#2e2116;--mut:#77644f;--st:#fffdf8}
+:root[data-theme=navy]{color-scheme:dark;--bg:#0b1730;--soft:#13244a;--line:#22385f;--ink:#eaf1ff;--mut:#9db0d0;--st:#0b1730}
+:root[data-theme=ungu]{color-scheme:dark;--bg:#170f28;--soft:#241a3c;--line:#372a55;--ink:#f2edff;--mut:#b4a8d2;--st:#170f28}
+:root[data-theme=hutan]{color-scheme:dark;--bg:#0b1a13;--soft:#13281e;--line:#21402f;--ink:#e8f5ee;--mut:#9cbcab;--st:#0b1a13}
+.tema{display:grid;grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:8px;margin:8px 0 4px}
+.tema button{display:flex;align-items:center;gap:8px;border:2px solid var(--line);background:var(--bg);color:var(--ink);border-radius:12px;padding:8px;cursor:pointer;font-size:13.5px;font-weight:600;text-align:left;min-height:44px}
+.tema button.on{border-color:var(--ink)}
+.tema i{flex:none;width:26px;height:26px;border-radius:8px;border:1px solid rgba(127,127,127,.35);position:relative;overflow:hidden}
+.tema i b{position:absolute;left:5px;right:5px;bottom:5px;height:5px;border-radius:3px}

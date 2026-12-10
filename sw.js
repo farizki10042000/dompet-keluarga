@@ -1,5 +1,5 @@
 /* Mode offline: simpan file aplikasi di HP. Selalu coba ambil versi terbaru dulu, pakai simpanan kalau offline. */
-const CACHE = 'dompet-v2';
+const CACHE = 'dompet-v3';
 const SHELL = ['./', 'index.html', 'config.js', 'css/style.css', 'manifest.webmanifest', 'assets/icon-192.png',
   'js/util.js', 'js/store.js', 'js/engine.js', 'js/engine-invest.js', 'js/metro.js', 'js/app.js', 'js/actions.js', 'js/main.js',
   'js/pages/common.js', 'js/pages/beranda.js', 'js/pages/budget.js', 'js/pages/analisa.js', 'js/pages/nabung.js', 'js/pages/portofolio.js',

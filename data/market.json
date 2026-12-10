@@ -1,0 +1,83 @@
+{
+ "tgl": "7 Des 2026",
+ "updAt": "10 Des 2026",
+ "kurs": 18495,
+ "kursTgl": "3 Des 2026",
+ "ihsg": {
+  "v": 5357.99,
+  "d": "7 Des 2026",
+  "awal": 8646,
+  "ket": "IHSG turun dalam sepanjang 2026. Menurut analis pemicunya risiko fiskal, ketidakpastian kebijakan, outlook utang negatif, dan dikeluarkannya sejumlah saham besar dari indeks MSCI."
+ },
+ "saham": [
+  {
+   "k": "BBCA",
+   "n": "Bank Central Asia",
+   "s": "Perbankan",
+   "h": 5950,
+   "d": "3 Des",
+   "lalu": 8075
+  },
+  {
+   "k": "BBRI",
+   "n": "Bank Rakyat Indonesia",
+   "s": "Perbankan",
+   "h": 3120,
+   "d": "2 Des",
+   "lalu": 3690
+  },
+  {
+   "k": "BMRI",
+   "n": "Bank Mandiri",
+   "s": "Perbankan",
+   "h": 4000,
+   "d": "3 Des",
+   "lalu": 5000
+  },
+  {
+   "k": "BBNI",
+   "n": "Bank Negara Indonesia",
+   "s": "Perbankan",
+   "h": 3620,
+   "d": "3 Des",
+   "lalu": 4400
+  },
+  {
+   "k": "TLKM",
+   "n": "Telkom Indonesia",
+   "s": "Telekomunikasi",
+   "h": 2120,
+   "d": "4 Des",
+   "lalu": 3700
+  },
+  {
+   "k": "ASII",
+   "n": "Astra International",
+   "s": "Otomotif & konglomerasi",
+   "h": 5700,
+   "d": "4 Des",
+   "lalu": 7400,
+   "lk": "puncak Jan 2026"
+  }
+ ],
+ "kripto": [
+  {
+   "k": "BTC",
+   "n": "Bitcoin",
+   "usd": 46251,
+   "d": "7 Des",
+   "lalu_usd": 92076,
+   "ket": "Sempat ke sekitar US$40.900, terendah hampir 3 tahun."
+  },
+  {
+   "k": "ETH",
+   "n": "Ethereum",
+   "idr": 26820000,
+   "d": "7 Des"
+  }
+ ],
+ "catatan": [
+  "The Fed rapat 9 Des 2026, pasar khawatir suku bunga AS naik.",
+  "Rupiah melemah: kurs JISDOR Rp18.495 per US$ (3 Des 2026)."
+ ]
+}

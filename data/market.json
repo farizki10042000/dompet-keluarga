@@ -1,87 +1,87 @@
 {
- "tgl": "11 Des 2026",
- "updAt": "13 Des 2026",
- "kurs": 18400,
- "kursTgl": "13 Des 2026",
+ "tgl": "14 Des 2026",
+ "updAt": "14 Des 2026",
+ "kurs": 18330,
+ "kursTgl": "14 Des 2026",
  "ihsg": {
-  "v": 5194.49,
-  "d": "11 Des 2026",
+  "v": 5170.5,
+  "d": "14 Des 2026",
   "awal": 8646.94,
-  "ket": "IHSG turun 39,9% sejak awal tahun 2026."
+  "ket": "IHSG turun 40,2% sejak awal tahun 2026."
  },
  "saham": [
   {
    "k": "BBCA",
    "n": "Bank Central Asia",
    "s": "Perbankan",
-   "h": 5900,
-   "d": "11 Des",
+   "h": 5800,
+   "d": "14 Des",
    "lalu": 8000
   },
   {
    "k": "BBRI",
    "n": "Bank Rakyat Indonesia",
    "s": "Perbankan",
-   "h": 2900,
-   "d": "11 Des",
-   "lalu": 3620
+   "h": 2890,
+   "d": "14 Des",
+   "lalu": 3630
   },
   {
    "k": "BMRI",
    "n": "Bank Mandiri",
    "s": "Perbankan",
-   "h": 3780,
-   "d": "11 Des",
-   "lalu": 4950
+   "h": 3790,
+   "d": "14 Des",
+   "lalu": 4820
   },
   {
    "k": "BBNI",
    "n": "Bank Negara Indonesia",
    "s": "Perbankan",
-   "h": 3400,
-   "d": "11 Des",
-   "lalu": 4230
+   "h": 3380,
+   "d": "14 Des",
+   "lalu": 4240
   },
   {
    "k": "TLKM",
    "n": "Telkom Indonesia",
    "s": "Telekomunikasi",
-   "h": 2090,
-   "d": "11 Des",
-   "lalu": 3570
+   "h": 2150,
+   "d": "14 Des",
+   "lalu": 3550
   },
   {
    "k": "ASII",
    "n": "Astra International",
    "s": "Otomotif & konglomerasi",
-   "h": 5525,
-   "d": "11 Des",
-   "lalu": 6450
+   "h": 5550,
+   "d": "14 Des",
+   "lalu": 6600
   }
  ],
  "kripto": [
   {
    "k": "BTC",
    "n": "Bitcoin",
-   "usd": 47937,
-   "d": "13 Des",
-   "lalu_usd": 90299
+   "usd": 46805,
+   "d": "14 Des",
+   "lalu_usd": 88175
   },
   {
    "k": "ETH",
    "n": "Ethereum",
-   "idr": 27230345,
-   "usd": 1480,
-   "d": "13 Des"
+   "idr": 26700762,
+   "usd": 1457,
+   "d": "14 Des"
   }
  ],
  "catatan": [
-  "Kurs rupiah sekitar Rp18.400 per US$ (13 Des 2026).",
-  "Emas dunia setara sekitar Rp2.214.673 per gram, belum termasuk biaya cetak dan pajak Antam."
+  "Kurs rupiah sekitar Rp18.330 per US$ (14 Des 2026).",
+  "Emas dunia setara sekitar Rp2.189.746 per gram, belum termasuk biaya cetak dan pajak Antam."
  ],
  "emasDunia": {
-  "idr_gram": 2214673,
-  "usd_oz": 3743.7,
-  "d": "11 Des 2026"
+  "idr_gram": 2189746,
+  "usd_oz": 3715.7,
+  "d": "14 Des 2026"
  }
 }

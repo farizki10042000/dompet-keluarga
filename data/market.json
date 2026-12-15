@@ -1,8 +1,8 @@
 {
  "tgl": "14 Des 2026",
- "updAt": "14 Des 2026",
- "kurs": 18330,
- "kursTgl": "14 Des 2026",
+ "updAt": "15 Des 2026",
+ "kurs": 18328,
+ "kursTgl": "15 Des 2026",
  "ihsg": {
   "v": 5170.5,
   "d": "14 Des 2026",
@@ -63,25 +63,25 @@
   {
    "k": "BTC",
    "n": "Bitcoin",
-   "usd": 46805,
-   "d": "14 Des",
-   "lalu_usd": 88175
+   "usd": 45539,
+   "d": "15 Des",
+   "lalu_usd": 86420
   },
   {
    "k": "ETH",
    "n": "Ethereum",
-   "idr": 26700762,
-   "usd": 1457,
-   "d": "14 Des"
+   "idr": 25831851,
+   "usd": 1409,
+   "d": "15 Des"
   }
  ],
  "catatan": [
-  "Kurs rupiah sekitar Rp18.330 per US$ (14 Des 2026).",
-  "Emas dunia setara sekitar Rp2.189.746 per gram, belum termasuk biaya cetak dan pajak Antam."
+  "Kurs rupiah sekitar Rp18.328 per US$ (15 Des 2026).",
+  "Emas dunia setara sekitar Rp2.200.880 per gram, belum termasuk biaya cetak dan pajak Antam."
  ],
  "emasDunia": {
-  "idr_gram": 2189746,
-  "usd_oz": 3715.7,
-  "d": "14 Des 2026"
+  "idr_gram": 2200880,
+  "usd_oz": 3735.0,
+  "d": "15 Des 2026"
  }
 }

@@ -1,13 +1,13 @@
 {
  "tgl": "30 Des 2026",
- "updAt": "30 Des 2026",
- "kurs": 18490,
- "kursTgl": "30 Des 2026",
+ "updAt": "31 Des 2026",
+ "kurs": 18483,
+ "kursTgl": "31 Des 2026",
  "ihsg": {
-  "v": 5167.21,
+  "v": 5151.49,
   "d": "30 Des 2026",
   "awal": 8646.94,
-  "ket": "IHSG turun 40,2% sejak awal tahun 2026."
+  "ket": "IHSG turun 40,4% sejak awal tahun 2026."
  },
  "saham": [
   {
@@ -22,7 +22,7 @@
    "k": "BBRI",
    "n": "Bank Rakyat Indonesia",
    "s": "Perbankan",
-   "h": 3070,
+   "h": 3060,
    "d": "30 Des",
    "lalu": 3660
   },
@@ -38,7 +38,7 @@
    "k": "BBNI",
    "n": "Bank Negara Indonesia",
    "s": "Perbankan",
-   "h": 3330,
+   "h": 3300,
    "d": "30 Des",
    "lalu": 4370
   },
@@ -46,7 +46,7 @@
    "k": "TLKM",
    "n": "Telkom Indonesia",
    "s": "Telekomunikasi",
-   "h": 2200,
+   "h": 2170,
    "d": "30 Des",
    "lalu": 3480
   },
@@ -54,7 +54,7 @@
    "k": "ASII",
    "n": "Astra International",
    "s": "Otomotif & konglomerasi",
-   "h": 5550,
+   "h": 5525,
    "d": "30 Des",
    "lalu": 6700
   }
@@ -63,25 +63,25 @@
   {
    "k": "BTC",
    "n": "Bitcoin",
-   "usd": 48634,
-   "d": "30 Des",
-   "lalu_usd": 88430
+   "usd": 50854,
+   "d": "31 Des",
+   "lalu_usd": 87509
   },
   {
    "k": "ETH",
    "n": "Ethereum",
-   "idr": 29045201,
-   "usd": 1571,
-   "d": "30 Des"
+   "idr": 30306206,
+   "usd": 1640,
+   "d": "31 Des"
   }
  ],
  "catatan": [
-  "Kurs rupiah sekitar Rp18.490 per US$ (30 Des 2026).",
-  "Emas dunia setara sekitar Rp2.127.181 per gram, belum termasuk biaya cetak dan pajak Antam."
+  "Kurs rupiah sekitar Rp18.483 per US$ (31 Des 2026).",
+  "Emas dunia setara sekitar Rp2.125.068 per gram, belum termasuk biaya cetak dan pajak Antam."
  ],
  "emasDunia": {
-  "idr_gram": 2127181,
-  "usd_oz": 3578.3,
-  "d": "30 Des 2026"
+  "idr_gram": 2125068,
+  "usd_oz": 3576.1,
+  "d": "31 Des 2026"
  }
 }

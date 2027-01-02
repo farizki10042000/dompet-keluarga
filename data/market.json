@@ -1,8 +1,8 @@
 {
  "tgl": "30 Des 2026",
- "updAt": "1 Jan 2027",
- "kurs": 18418,
- "kursTgl": "1 Jan 2027",
+ "updAt": "2 Jan 2027",
+ "kurs": 18478,
+ "kursTgl": "31 Des 2026",
  "ihsg": {
   "v": 5151.49,
   "d": "30 Des 2026",
@@ -63,24 +63,24 @@
   {
    "k": "BTC",
    "n": "Bitcoin",
-   "usd": 49263,
-   "d": "1 Jan",
-   "lalu_usd": 88732
+   "usd": 46893,
+   "d": "2 Jan",
+   "lalu_usd": 89945
   },
   {
    "k": "ETH",
    "n": "Ethereum",
-   "idr": 29403231,
-   "usd": 1596,
-   "d": "1 Jan"
+   "idr": 28171743,
+   "usd": 1525,
+   "d": "2 Jan"
   }
  ],
  "catatan": [
-  "Kurs rupiah sekitar Rp18.418 per US$ (1 Jan 2027).",
-  "Emas dunia setara sekitar Rp2.129.793 per gram, belum termasuk biaya cetak dan pajak Antam."
+  "Kurs rupiah sekitar Rp18.478 per US$ (31 Des 2026).",
+  "Emas dunia setara sekitar Rp2.136.731 per gram, belum termasuk biaya cetak dan pajak Antam."
  ],
  "emasDunia": {
-  "idr_gram": 2129793,
+  "idr_gram": 2136731,
   "usd_oz": 3596.7,
   "d": "31 Des 2026"
  }
